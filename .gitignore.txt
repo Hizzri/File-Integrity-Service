@@ -1,0 +1,50 @@
+# Папки сборки
+build/
+build-*/
+cmake-build-*/
+x64/
+x86/
+Debug/
+Release/
+*.build/
+
+# Сгенерированные файлы Qt
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+*.moc
+
+# Файлы сборки CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Исполняемые файлы
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
+
+# Объектные файлы
+*.o
+*.obj
+*.pdb
+*.idb
+*.ilk
+
+# VS Code (если не хотите делиться настройками)
+.vscode/
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+*.swp
+*~
